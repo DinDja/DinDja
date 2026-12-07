@@ -371,7 +371,7 @@
     <text x="786.0" y="218.0" class="glyph" opacity="1.00">タ</text><text x="786.0" y="235.0" class="glyph" opacity="0.84">Q</text><text x="786.0" y="252.0" class="glyph" opacity="0.70">マ</text><text x="786.0" y="269.0" class="glyph" opacity="0.57">ナ</text><text x="786.0" y="286.0" class="glyph" opacity="0.44">1</text><text x="786.0" y="303.0" class="glyph" opacity="0.33">ム</text><text x="786.0" y="320.0" class="glyph" opacity="0.23">4</text><text x="786.0" y="337.0" class="glyph" opacity="0.15">2</text><text x="786.0" y="354.0" class="glyph-bright" opacity="0.08">O</text><text x="786.0" y="371.0" class="glyph" opacity="0.06">キ</text>
     <text x="786.0" y="422.0" class="head" opacity="0.56">タ</text>
   </g>
-  <g style="animation: fall49 5.50s linear infinite; animation-delay:-6.20s">
+  <g style="animation: fall49 5.48s linear infinite; animation-delay:-6.20s">
     <text x="802.0" y="14.0" class="glyph" opacity="1.00">D</text><text x="802.0" y="31.0" class="glyph" opacity="0.84">S</text><text x="802.0" y="48.0" class="glyph" opacity="0.70">O</text><text x="802.0" y="65.0" class="glyph" opacity="0.57">イ</text><text x="802.0" y="82.0" class="glyph" opacity="0.44">セ</text><text x="802.0" y="99.0" class="glyph" opacity="0.33">G</text><text x="802.0" y="116.0" class="glyph" opacity="0.23">W</text><text x="802.0" y="133.0" class="glyph" opacity="0.15">2</text><text x="802.0" y="150.0" class="glyph" opacity="0.08">6</text><text x="802.0" y="167.0" class="glyph" opacity="0.06">3</text>
     <text x="802.0" y="218.0" class="head" opacity="0.55">D</text>
     <text x="802.0" y="218.0" class="glyph" opacity="1.00">D</text><text x="802.0" y="235.0" class="glyph" opacity="0.84">S</text><text x="802.0" y="252.0" class="glyph" opacity="0.70">O</text><text x="802.0" y="269.0" class="glyph" opacity="0.57">イ</text><text x="802.0" y="286.0" class="glyph" opacity="0.44">セ</text><text x="802.0" y="303.0" class="glyph" opacity="0.33">G</text><text x="802.0" y="320.0" class="glyph" opacity="0.23">W</text><text x="802.0" y="337.0" class="glyph" opacity="0.15">2</text><text x="802.0" y="354.0" class="glyph" opacity="0.08">6</text><text x="802.0" y="371.0" class="glyph" opacity="0.06">3</text>
@@ -441,7 +441,7 @@
   <!-- ── Frame labels ── -->
   <text x="40" y="30" class="title">DinDja@matrix:~$ git log --contributions 2026</text>
   <text x="940" y="30" text-anchor="end" class="title" style="opacity:0.75">sudo make me productive</text>
-  <text x="40" y="344" class="label">1830 commits decoded · 53 weeks</text>
+  <text x="40" y="344" class="label">1834 commits decoded · 53 weeks</text>
   <text x="940" y="344" text-anchor="end" class="label" style="opacity:0.55">the grid has you</text>
 
   <!-- ── Border ── -->
